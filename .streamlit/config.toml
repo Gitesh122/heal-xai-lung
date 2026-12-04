@@ -1,0 +1,9 @@
+[server]
+maxUploadSize = 5000
+
+[theme]
+base = "dark"
+backgroundColor = "#0b1026"
+secondaryBackgroundColor = "#121842"
+primaryColor = "#7c83ff"
+textColor = "#e6e9ff"
